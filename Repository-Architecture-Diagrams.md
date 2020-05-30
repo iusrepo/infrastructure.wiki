@@ -1,5 +1,3 @@
-# Repository Architecture Diagrams
-
 ## repo.ius.io
 
 ```
