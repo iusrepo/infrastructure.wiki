@@ -1,4 +1,6 @@
-# repo.ius.io
+# Repository Architecture Diagrams
+
+## repo.ius.io
 
 ```
             +-------------+
@@ -16,7 +18,7 @@
 +----------------+    +----------------+
 ```
 
-# vault.ius.io
+## vault.ius.io
 
 ```
    +-------------+
